@@ -3,8 +3,6 @@
 #include <cmath>
 #include "models.h"
 
-// ВНИМАНИЕ: generateSignal больше не входит в публичный интерфейс models.h,
-// поэтому эталонные траектории проверяем, подавая сигнал напрямую.
 
 struct ModelCase {
     int    modelType;   // 1=Linear, 2=Nonlinear, 3=Differential
