@@ -61,9 +61,11 @@ Anti-windup ограничение входного сигнала $`u_min ≤ u
 <img width="697" height="352" alt="image" src="https://github.com/user-attachments/assets/86070ac0-624e-4572-975a-ef27c063a06a" />
 
 Графики:
+
 <img width="783" height="626" alt="image" src="https://github.com/user-attachments/assets/c966dd29-b5f0-455d-a2b0-221a7e6fd3cc" />
 
 Проведённые тесты покрывают 98% строк кода:
+
 <img width="867" height="740" alt="image" src="https://github.com/user-attachments/assets/6be1f7dd-c004-4ac2-87a0-219edccdab81" />
 
 
