@@ -56,15 +56,44 @@ Anti-windup ограничение входного сигнала $`u_min ≤ u
 + *Режим А:* исполнения заданного количества шагов
 + *Режим Б:* исполнения до момента достижения заданной точности. Предусмотрено предельное количество шагов, выполняемых при недостижении заданной точности.
 
-СКРИНШОТЫ МЕНЮ ВЫБОРА
+<img width="537" height="582" alt="image" src="https://github.com/user-attachments/assets/40059089-ade9-407e-8611-0e3c8f0a5a56" />
 
-СКРИНШОНЫ CSV И ГРАфИКА
+<img width="697" height="352" alt="image" src="https://github.com/user-attachments/assets/86070ac0-624e-4572-975a-ef27c063a06a" />
+
+Графики:
+<img width="783" height="626" alt="image" src="https://github.com/user-attachments/assets/c966dd29-b5f0-455d-a2b0-221a7e6fd3cc" />
+
+Проведённые тесты покрывают 98% строк кода:
+<img width="867" height="740" alt="image" src="https://github.com/user-attachments/assets/6be1f7dd-c004-4ac2-87a0-219edccdab81" />
+
+
+<img width="830" height="415" alt="image" src="https://github.com/user-attachments/assets/be0f5a5b-5d91-4cfc-9bdb-c63035719c61" />
+
+
+<img width="1401" height="712" alt="image" src="https://github.com/user-attachments/assets/69e38e68-f65b-4a12-b600-0bed6766e789" />
+
+Doxygen-документация создаёт html страницу с удобной навигацией:
+<img width="1088" height="467" alt="image" src="https://github.com/user-attachments/assets/aba52a2f-39d4-47d3-af67-556b5bbcb9ed" />
+
 
 # 5. Инженерный анализ
 
 ПОДБОР КОЭффИЦИЕНТОВ
 
-Для подбора коэффициентов, имеющих наибольшую результативность, измеряемую количеством выполненных шагов, будем моделировать ону и
+Для подбора коэффициентов, имеющих наибольшую результативность, измеряемую количеством выполненных шагов, будем моделировать одно и то же уравнение в режиме заданной точности с разным набором коэффициентов:
+
++ П ($`K_p = 2, K_i = K_d = 0`$):
+<img width="785" height="631" alt="image" src="https://github.com/user-attachments/assets/072d2da2-9aec-4fdc-8885-4b8420795d40" />
+
+
++ ПИ ($`K_p = 2, K_i = 3, K_d = 0`$):
+<img width="786" height="632" alt="image" src="https://github.com/user-attachments/assets/bf34a219-e99e-4ef8-b172-20c4d84ae4f5" />
+
+
++ ПИД: ($`K_p = 2, K_i = 3, K_d = 0.5`$)
+<img width="785" height="630" alt="image" src="https://github.com/user-attachments/assets/62413252-5f0b-4d8b-ae8c-bcf515b25879" />
+
+Как можно увидеть, ошибка быстрее уменьшается в полном ПИД варианте.
 
 # 6. Вывод
 
