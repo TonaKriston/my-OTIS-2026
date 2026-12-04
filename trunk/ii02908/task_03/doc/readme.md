@@ -83,15 +83,15 @@ Doxygen-документация создаёт html страницу с удо�
 Для подбора коэффициентов, показывающих наибольшую результативность, измеряемую количеством выполненных шагов, будем моделировать одно и то же уравнение в режиме заданной точности с разным набором коэффициентов:
 
 + П ($`K_p = 2, K_i = K_d = 0`$):
-<img width="785" height="631" alt="image" src="https://github.com/user-attachments/assets/072d2da2-9aec-4fdc-8885-4b8420795d40" />
+<img width="787" height="630" alt="image" src="https://github.com/user-attachments/assets/21e9a30f-4feb-469c-b7bd-fcbfd972dbb2" />
 
 
 + ПИ ($`K_p = 2, K_i = 3, K_d = 0`$):
-<img width="786" height="632" alt="image" src="https://github.com/user-attachments/assets/bf34a219-e99e-4ef8-b172-20c4d84ae4f5" />
+<img width="786" height="628" alt="image" src="https://github.com/user-attachments/assets/5b4c7129-f27c-4cac-9a3b-1e6731c3bc42" />
 
 
 + ПИД: ($`K_p = 2, K_i = 3, K_d = 0.5`$)
-<img width="785" height="630" alt="image" src="https://github.com/user-attachments/assets/62413252-5f0b-4d8b-ae8c-bcf515b25879" />
+<img width="785" height="629" alt="image" src="https://github.com/user-attachments/assets/423de2ba-0151-40d0-8ef2-ba490aab838a" />
 
 Как можно увидеть, ошибка быстрее уменьшается в полном ПИД варианте.
 
