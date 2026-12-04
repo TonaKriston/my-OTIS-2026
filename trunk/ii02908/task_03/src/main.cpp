@@ -151,12 +151,9 @@ int main() {
     string finalCommand =
         R"("C:\Program Files\gnuplot\bin\gnuplot.exe" plot.gp)";
 
-    int result = system(finalCommand.c_str());
-
-    if (result == 0) {
-        cout << "Plots successfully generated.\n";
-        // Открываем готовую картинку
-        system("plot.png");
+    if (int result = system(finalCommand.c_str()); result == 0) {
+    cout << "Plots successfully generated.\n";
+    system("plot.png");
     } else {
         cout << "Error: Could not run gnuplot. Check the path in main.cpp.\n";
     }
