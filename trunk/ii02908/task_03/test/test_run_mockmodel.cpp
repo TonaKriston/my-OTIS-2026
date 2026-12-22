@@ -23,19 +23,10 @@ public:
 // ---------- Mock-ПИД ----------
 class MockPID : public PIDController {
 public:
-    // Переопределяем calculate; reset у PIDController не виртуальный,
-    // поэтому проверять вызов pid->reset() через мок нельзя.
-    // Вместо этого проверяем поведение через calculate.
+
     MockPID() : PIDController(1.0, 0.0, 0.0, -100.0, 100.0) {}
     MOCK_METHOD(double, calculate, (double error, double dt), (override));
 };
-
-// ПРИМЕЧАНИЕ: если PIDController::calculate не объявлен virtual,
-// раскомментируйте в pid.h:
-//   virtual double calculate(double error, double dt);
-//   virtual void reset();
-// и virtual ~PIDController() = default;
-// Иначе MOCK_METHOD не сработает.
 
 // ============================================================
 // Режим A: фиксированное количество шагов

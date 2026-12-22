@@ -12,8 +12,6 @@ set "COVERAGE_DIR=%PROJECT_ROOT%\coverage"
 set "OPENCPPCOVERAGE=C:\Program Files\OpenCppCoverage\OpenCppCoverage.exe"
 
 :: --- Doxygen ---
-:: Если doxygen не в PATH, укажите полный путь, например:
-:: set "DOXYGEN=C:\Program Files\doxygen\bin\doxygen.exe"
 set "DOXYGEN=doxygen"
 set "DOXYFILE=%PROJECT_ROOT%\Doxyfile"
 :: OUTPUT_DIRECTORY = doc относительно расположения Doxyfile

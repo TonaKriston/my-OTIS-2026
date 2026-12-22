@@ -16,8 +16,7 @@
  * @see PIDController::reset()
  */
 PIDController::PIDController(double kp, double ki, double kd, double min, double max) 
-    : Kp(kp), Ki(ki), Kd(kd), u_min(min), u_max(max) {
-    reset();
+    : Kp(kp), Ki(ki), Kd(kd), u_min(min), u_max(max) { 
 }
 
 /**
